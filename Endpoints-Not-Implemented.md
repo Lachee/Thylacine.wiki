@@ -18,6 +18,8 @@ Here is a list of endpoints not yet implemented. Some are not implemented as the
 | Modify Guild Intergrations | | Intergration** | yes |
 | Delete Guild Intergration | | Intergration ** | yes |
 | Sync Guild Intergration | | Intergration** | yes |
+| Get Guild Embed | FetchGuildEmbed | Don't fully know what Guild Embeds are and from my understanding are not nessary. | yes |
+| Modify Guild Embed | ModifyGuildEmbed | ^^ Same as above ^^ | yes |
 
 
 *`Gateway Events` mean that any changes are automatically reflected because of Gateway Events. There are implementation of most of these methods, but they do not use REST calls.
