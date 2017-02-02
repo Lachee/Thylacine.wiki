@@ -21,4 +21,5 @@ Here is a list of endpoints not yet implemented. Some are not implemented as the
 
 
 *`Gateway Events` mean that any changes are automatically reflected because of Gateway Events. There are implementation of most of these methods, but they do not use REST calls.
+
 **`Intergrations` means I have no clue what intergrations are. I will get around to it eventually.
