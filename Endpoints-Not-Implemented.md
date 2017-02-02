@@ -12,6 +12,13 @@ Here is a list of endpoints not yet implemented. Some are not implemented as the
 | Add Guild Member | AddGuildMember | Requires oAuth. This library is about bots, not users. | no |
 | Get Guild Roles | FetchGuildRoles | GatewayEvents* | no |
 | Modify Guild Role Positions | ModifyRolePositions | Needs some more thought on how to implement | yes |
+| Get Voice Regions | FetchVoiceRegions | This library does not handle any sort of Voice | no |
+| Get Guild Intergrations | FetchGuildIntergrations | I have no idea what guild intergrations are | yes |
+| Create Guild Intergrations | CreateGuildIntergrations | I have no idea what guild intergrations are still | yes |
+| Modify Guild Intergrations | | Intergration** | yes |
+| Delete Guild Intergration | | Intergration ** | yes |
+| Sync Guild Intergration | | Intergration** | yes |
 
 
 *`Gateway Events` mean that any changes are automatically reflected because of Gateway Events. There are implementation of most of these methods, but they do not use REST calls.
+**`Intergrations` means I have no clue what intergrations are. I will get around to it eventually.
