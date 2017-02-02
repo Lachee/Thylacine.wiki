@@ -1,1 +1,4 @@
-Welcome to the Thylacine wiki!
+# Thylacine
+Welcome to the Thylacine Wiki! Thylacine (or Tasmanian Tiger) is a C# library for Discord to make bots. It has been designed with my own use in mind and has some features to make it easier. Its requirements where to simplify the Message recieve events and work on Mono 4.6. It must also intergrate with another project of mine so it uses specific versions of Json.net and Restsharp and must be easily interchanged without confusing project setups or redundant features.
+
+This code is still a work in progress and at the moment contains no documentation. It has intelsense documentation while developing your bot, but no specific guide other than https://discordapp.com/developers/docs/ . Tutorials are to come with instuctions of making simple text bots.
