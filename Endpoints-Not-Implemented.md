@@ -30,8 +30,6 @@ Here is a list of endpoints not yet implemented. Some are not implemented as the
 |   Endpoint	|   Implementation	|   Reason	|   Priority Planned |
 |---	|---	|---	|---	|
 | Get Current User | FetchCurrentUser | Gateway Event* | no |
-| Get User | FetchUser | NYI | high priority |
-| Modify Current User | | NYI | high priority |
 | Get Current User Guilds | FetchCurrentUserGuilds | Gateway Event* | no |
 | Leave Guild | Leave | Should a bot be really allowed to leave a guild? I am not sure | maybe |
 | Get User DM | FetchUserDM | Gateway Event* | no |
